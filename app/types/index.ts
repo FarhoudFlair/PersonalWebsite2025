@@ -26,7 +26,7 @@ export interface Experience {
   startDate: string;
   endDate: string | 'Present';
   location: string;
-  type: 'full-time' | 'part-time' | 'contract' | 'freelance';
+  type: 'full-time' | 'part-time' | 'contract' | 'freelance' | 'internship';
   achievements: string[];
   technologies: string[];
   companyUrl?: string;
